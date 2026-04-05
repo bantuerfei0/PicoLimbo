@@ -57,3 +57,4 @@ tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.22", features = ["env-filter"] }
 uuid = { version = "1.19.0", features = ["v4"] }
 walkdir = "2.5.0"
+tokio-util = { version = "0.7", features = ["rt"] }
